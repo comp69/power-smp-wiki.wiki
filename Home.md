@@ -1,6 +1,6 @@
 # Power SMP Wiki
 
-Welcome to the official wiki for **Power SMP** — a Fabric mod that adds 39 unique Power Items to Minecraft, each based on a vanilla potion effect. Instead of relying on potions, every effect exists as a collectible item you can equip, upgrade, and use in the field.
+Welcome to the official wiki for **The Power SMP**  a Fabric mod that adds 39 unique Power Items to Minecraft, each based on a vanilla potion effect. Instead of relying on potions, every effect exists as a collectible item you can equip, upgrade, and use in the field.
 
 This wiki covers everything you need to know: what each Power does, where to find it, how the tier system works, and the mechanics behind equipping and using them.
 

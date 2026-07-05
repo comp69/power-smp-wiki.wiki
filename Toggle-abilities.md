@@ -85,7 +85,7 @@ Press your slot's ability key (default B / H / K for slots 1–3) to turn these 
 | Level | Effect |
 |:---:|---|
 | I | Trial spawners you activate spawn 1 extra mob |
-| II | Vault rewards roll twice you get the better result |
+| II | Vault rewards roll twice — you get the better result |
 | III | Ominous vaults unlock without a key if you solo the trial |
 | IV | +20% chance at ominous-tier loot from any vault |
 | V | On-demand: instantly reset a trial spawner's cooldown (once per spawner/day) |
@@ -110,4 +110,4 @@ Press your slot's ability key (default B / H / K for slots 1–3) to turn these 
 | II | On-demand: cancel fall damage once (60s cooldown) |
 | III | Fall damage cancel cooldown reduced to 30s |
 | IV | Fall damage cancel cooldown reduced to 15s |
-| V | No cooldown cancel always available |
+| V | No cooldown — cancel always available |

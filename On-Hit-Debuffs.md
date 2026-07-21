@@ -33,7 +33,7 @@ These trigger automatically when you attack, whether by melee or (at higher tier
 | II | Duration 4s |
 | III | You are immune to Wither |
 | IV | Wither also applies on arrow hits |
-| V | Duration 6s, Wither II |
+| V | Duration 10s, Wither II |
 
 ---
 
@@ -55,8 +55,7 @@ These trigger automatically when you attack, whether by melee or (at higher tier
 | II | Duration 5s |
 | III | You are immune to Weakness |
 | IV | −2 damage to target |
-| V | Duration 8s, −3 damage to target |
-
+| V | Duration 15s, −5 damage to target |
 ---
 
 ## Nausea
@@ -77,7 +76,7 @@ These trigger automatically when you attack, whether by melee or (at higher tier
 | II | Duration 2s |
 | III | Blind also applies on arrow hits |
 | IV | Duration 3s, you are immune to Blindness |
-| V | On-demand: blind all enemies in 5-block radius (20s cooldown) |
+| V | On-demand: blind all enemies in 5-block radius for 3s (20s cooldown) |
 
 ---
 
@@ -108,8 +107,8 @@ Counter-hit effect: this triggers on whoever hits *you*, not on your own attacks
 ## Weaving
 | Level | Effect |
 |:---:|---|
-| I | Leaves a cobweb at the target's feet on hit |
-| II | Weaving II (same) |
-| III | Weaving III (same) |
+| I | Leaves a cobweb at the target's feet on hit (8s internal cooldown between webs) |
+| II | Cobweb cooldown reduced to 5s |
+| III | Cobweb cooldown reduced to 2s |
 | IV | Cobwebs you place don't slow you down |
 | V | Cobwebs you place trap mobs 25% longer |

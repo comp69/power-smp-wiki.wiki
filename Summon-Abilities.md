@@ -31,6 +31,6 @@ These Powers can call in allies to fight alongside you, either through chance pr
 |:---:|---|
 | I | Melee hits have a 15% chance to summon a silverfish ally that fights for you for 15s |
 | II | Chance increased to 30% |
-| III | On-demand: summon 2 silverfish allies to fight for you (45s cooldown) |
+| III | On-demand: summon 2 silverfish allies to fight for you for 15s (45s cooldown) |
 | IV | Summoned silverfish deal 50% more damage |
 | V | Killing a mob has a chance to summon a swarm of 3 silverfish allies |

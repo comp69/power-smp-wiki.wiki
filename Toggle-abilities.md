@@ -18,7 +18,7 @@ Press your slot's ability key (default B / H / K for slots 1–3) to turn these 
 ## Conduit Power
 | Level | Effect |
 |:---:|---|
-| I | Underwater haste + mining speed |
+| I | Underwater Haste + mining speed, active only while submerged, auto-suspends at the surface and resumes on re-entry without needing to re-toggle |
 | II | Adds underwater night vision |
 | III | No longer needs water breathing underwater |
 | IV | +10% underwater attack speed |
@@ -33,7 +33,7 @@ Press your slot's ability key (default B / H / K for slots 1–3) to turn these 
 | II | Raid gets +1 extra wave |
 | III | −10% damage taken during raids you triggered |
 | IV | Raid mobs drop 50% more loot |
-| V | Manually trigger a raid on demand while in a village (30 min cooldown) |
+| V | Manually trigger a raid on demand in any village (30 min cooldown) |
 
 ---
 
@@ -44,17 +44,17 @@ Press your slot's ability key (default B / H / K for slots 1–3) to turn these 
 | II | Faster ascent, sneak to descend |
 | III | Immune to fall damage while toggled |
 | IV | Toggling off applies 5s of Slow Falling for a safe landing |
-| V | Small lateral air control while floating |
+| V | Double-sneak to hover in place and stop ascending (single sneak still descends as in level II) |
 
 ---
 
 ## Fire Resistance
 | Level | Effect |
 |:---:|---|
-| I | Fire immunity |
-| II | Walk on lava without burning |
+| I | Fire immunity; items with this effect are fireproof and won't burn if dropped in lava or fire |
+| II | Lava acts as solid ground — you can walk on its surface without sinking or burning |
 | III | Immune to direct fire from blazes & magma cubes |
-| IV | +10% damage reduction from fire sources |
+| IV | Fire and lava you create (flint & steel, fire charges, Fire Aspect weapons) burns enemies 50% longer and deals 20% bonus damage |
 | V | Standing in fire/lava extinguishes nearby allies |
 
 ---
@@ -74,10 +74,10 @@ Press your slot's ability key (default B / H / K for slots 1–3) to turn these 
 | Level | Effect |
 |:---:|---|
 | I | Permanent Night Vision |
-| II | On-demand: 5s ore X-ray vision |
-| III | Ore X-ray duration extended to 30s |
-| IV | On-demand: 5s see-through-walls |
-| V | See-through-walls duration extended to 30s |
+| II | On-demand: X-ray Vision reveals ores through walls for 5s (60s cooldown) | 
+| III | X-ray Vision duration extended to 15s, cooldown reduced to 45s |
+| IV | X-ray Vision also reveals players & hostile mobs through walls |
+| V | X-ray Vision duration extended to 30s, cooldown reduced to 30s |
 
 ---
 
@@ -97,17 +97,17 @@ Press your slot's ability key (default B / H / K for slots 1–3) to turn these 
 |:---:|---|
 | I | Infinite underwater air |
 | II | No underwater vision fog |
-| III | Faster air-bar refill |
-| IV | Can breathe in any liquid except lava |
-| V | Allies within 5 blocks also get Water Breathing |
+| III | Take 20% reduced damage from aquatic mobs (Guardians, Elder Guardians, Drowned), immune to the Mining Fatigue inflicted by Guardian thorns |
+| IV | Can breathe in any liquid except lava | (will be reworked )
+| V | Allies within 10 blocks also get Water Breathing |
 
 ---
 
 ## Slow Falling
 | Level | Effect |
 |:---:|---|
-| I | Permanent Slow Falling (passive) |
-| II | On-demand: cancel fall damage once (60s cooldown) |
-| III | Fall damage cancel cooldown reduced to 30s |
-| IV | Fall damage cancel cooldown reduced to 15s |
-| V | No cooldown — cancel always available |
+| I | Permanent Slow Falling (passive), prevents all fall damage |
+| II | On-demand: **Rapid Descent** — press your ability key to cancel Slow Falling and drop at normal speed until you land or press again; you still take no fall damage (60s cooldown) |
+| III | Rapid Descent cooldown reduced to 30s, +15% horizontal air control while slow-falling |
+| IV | Rapid Descent cooldown reduced to 15s, landing out of Rapid Descent grants a brief Speed I boost (0.5s) from the momentum |
+| V | Rapid Descent has no cooldown, horizontal air control increased to 30% |

@@ -29,8 +29,8 @@ Press your slot's ability key to trigger these. They fire once and then go on co
 ## Glowing
 | Level | Effect |
 |:---:|---|
-| I | Hostile mobs within 15 blocks glow for 5s |
-| II | Duration 10s |
-| III | Glowing mobs also visible through walls |
-| IV | Cooldown halved |
-| V | Passively highlights all players within 20 blocks through walls (permanent while equipped) |
+| I | Hostile mobs within 15 blocks glow for 5s (20s cooldown) |
+| II | Duration increased to 10s |
+| III | Radius increased to 25 blocks |
+| IV | Cooldown reduced to 10s |
+| V | Passively highlights all players within 20 blocks through walls (permanent while equipped) | 

@@ -77,18 +77,19 @@ These Powers are always active while equipped — no keybind needed.
 | II | Haste II |
 | III | Haste III |
 | IV | Haste IV |
-| V | Haste V, instantly breaks blocks with hardness ≤ 0.5 |
+| V | Haste V, instantly breaks blocks with hardness ≤ 50.0 (e.g. stone, deepslate, etc.), and the ability to break bedrock |
+
 
 ---
 
 ## Luck
 | Level | Effect |
 |:---:|---|
-| I | +1 Luck |
-| II | +2 Luck |
-| III | +3 Luck |
-| IV | +4 Luck |
-| V | +5 Luck, bonus fishing loot quality |
+| I | 10% chance to double drops when mining blocks or killing mobs, +5% bonus XP from mining & mob kills |
+| II | Double-drop chance increased to 15%, bonus XP increased to 10% |
+| III | Double-drop chance increased to 20%, bonus XP increased to 15%, 5% cheaper villager trades |
+| IV | Double-drop chance increased to 25%, bonus XP increased to 20%, 10% cheaper villager trades |
+| V | Double-drop chance increased to 30%, bonus XP increased to 25%, 15% cheaper villager trades, noticeably better fishing loot quality, small chance for a bonus item when opening any chest |
 
 ---
 
@@ -110,4 +111,4 @@ These Powers are always active while equipped — no keybind needed.
 | II | Hunger never drops below 90% |
 | III | Hunger doesn't drop from passive movement or jumping |
 | IV | Eating restores 50% more hunger |
-| V | Hunger never drops |
+| V | Hunger never drops, **overflow saturation**: hunger can overfill past the normal 10-bar cap up to 20, decaying 1 point per 20s, granting Regeneration I while overfilled (same idea as stacking golden apples) |

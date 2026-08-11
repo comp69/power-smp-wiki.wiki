@@ -1,6 +1,6 @@
 # Passive Stat Effects
 
-These Powers are always active while equipped — no keybind needed.
+These Powers are always active while equipped.
 
 ---
 
@@ -55,7 +55,7 @@ These Powers are always active while equipped — no keybind needed.
 | II | Jump Boost II |
 | III | Jump Boost III |
 | IV | Jump Boost IV |
-| V | Jump Boost V, immune to fall damage from your own jumps |
+| V | Jump Boost V |
 
 ---
 
@@ -75,21 +75,20 @@ These Powers are always active while equipped — no keybind needed.
 |:---:|---|
 | I | Haste I |
 | II | Haste II |
-| III | Haste III |
-| IV | Haste IV |
-| V | Haste V, instantly breaks blocks with hardness ≤ 50.0 (e.g. stone, deepslate, etc.), and the ability to break bedrock |
-
+| III | Haste III, auto smelts mined ores |
+| IV | Haste IV, auto smelts mined ores |
+| V | Haste V, instantly breaks blocks with hardness ≤ 50.0 (e.g. stone, deepslate), can break bedrock, auto smelts mined ores |
 
 ---
 
 ## Luck
 | Level | Effect |
 |:---:|---|
-| I | 10% chance to double drops when mining blocks or killing mobs, +5% bonus XP from mining & mob kills |
-| II | Double-drop chance increased to 15%, bonus XP increased to 10% |
-| III | Double-drop chance increased to 20%, bonus XP increased to 15%, 5% cheaper villager trades |
-| IV | Double-drop chance increased to 25%, bonus XP increased to 20%, 10% cheaper villager trades |
-| V | Double-drop chance increased to 30%, bonus XP increased to 25%, 15% cheaper villager trades, noticeably better fishing loot quality, small chance for a bonus item when opening any chest |
+| I | 20% chance to double drops when mining blocks or killing mobs, +10% bonus XP from mining & mob kills |
+| II | Double drop chance increased to 30%, bonus XP increased to 20% |
+| III | Double drop chance increased to 40%, bonus XP increased to 30%, 10% cheaper villager trades |
+| IV | Double drop chance increased to 50%, bonus XP increased to 40%, 20% cheaper villager trades |
+| V | Double drop chance increased to 60%, bonus XP increased to 50%, 30% cheaper villager trades, noticeably better fishing loot quality, small chance for a bonus item when opening any chest |
 
 ---
 
@@ -100,7 +99,7 @@ These Powers are always active while equipped — no keybind needed.
 | II | Regeneration II |
 | III | Regeneration II, restores 1 hunger point every 30s |
 | IV | Regeneration III |
-| V | Regeneration III, regen rate doubles for 10s after taking fall or fire damage |
+| V | Regeneration IV (passive) |
 
 ---
 
@@ -111,4 +110,4 @@ These Powers are always active while equipped — no keybind needed.
 | II | Hunger never drops below 90% |
 | III | Hunger doesn't drop from passive movement or jumping |
 | IV | Eating restores 50% more hunger |
-| V | Hunger never drops, **overflow saturation**: hunger can overfill past the normal 10-bar cap up to 20, decaying 1 point per 20s, granting Regeneration I while overfilled (same idea as stacking golden apples) |
+| V | Hunger never drops, **overflow saturation**: hunger can overfill past the normal 10 bar cap up to 20, decaying 1 point per 20s(same idea as stacking golden apples) |

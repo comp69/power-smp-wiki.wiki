@@ -10,8 +10,8 @@ Powers with unique mechanics tied to a specific theme.
 | I | Sculk sensors and the Warden don't detect your footsteps |
 | II | Also ignores shrieker activation |
 | III | 30% harder for mobs to detect you in low light |
-| IV | Brief night vision at light level 0 |
-| V | Warden treats you as already-investigated after one encounter per day |
+| IV | Night vision at light level 0 |
+| V | Wardens don't attack you for any reason at all |
 
 ---
 
@@ -22,7 +22,7 @@ Powers with unique mechanics tied to a specific theme.
 | II | Guardians never target you |
 | III | Underwater knockback resistance |
 | IV | +30% underwater damage, sea creatures drop extra loot |
-| V | Breathe and fight at full strength in any liquid |
+| V | Breathe and fight at full strength in any water |
 
 ---
 

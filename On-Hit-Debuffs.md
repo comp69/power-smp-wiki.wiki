@@ -110,5 +110,5 @@ Counter-hit effect: this triggers on whoever hits *you*, not on your own attacks
 | I | Leaves a cobweb at the target's feet on hit (8s internal cooldown between webs) |
 | II | Cobweb cooldown reduced to 5s |
 | III | Cobweb cooldown reduced to 2s |
-| IV | Cobwebs you place don't slow you down |
+| IV | Cobwebs don't slow you down |
 | V | Cobwebs you place trap mobs 25% longer |
